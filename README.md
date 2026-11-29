@@ -53,6 +53,10 @@ no clock, so two runs write byte-identical output:
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
+Verified: two runs write byte-identical output (same sha256 as
+`news-v1.png`), and the program also runs clean from a read-only copy
+of the repository.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

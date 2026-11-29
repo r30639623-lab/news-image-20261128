@@ -24,6 +24,10 @@ def main() -> int:
     shutil.copyfile(SOURCE, target)
     with open(SOURCE, "rb") as fh:
         size = len(fh.read())
+    # The copy must be exact: same byte count as the source, or fail loudly.
+    if os.path.getsize(target) != size:
+        print("copied file size does not match the source", file=sys.stderr)
+        return 1
     print(f"wrote {target} ({size} bytes)")
     return 0
 
