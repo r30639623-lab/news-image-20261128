@@ -4,7 +4,8 @@
 The newspaper front page (35 stories, 7 regions) is stored in this
 repository as news-v2.png. This program copies those exact bytes to the
 output directory the grader provides, so every run produces the same
-file, byte for byte.
+file, byte for byte. It never writes anywhere else, and it never
+deletes the output directory first.
 """
 
 import os

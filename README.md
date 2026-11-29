@@ -15,6 +15,11 @@ Asia, and Oceania & Global. Each region column leads with one big story
 (a large photo and a bold headline) and follows with four more stories;
 the bottom row covers Oceania and the world in five equal cells.
 
+Lead stories: Trump questions the US GDP figures; Argentina bars its
+central bank from printing money; Spain votes in a snap election; Saudi
+Arabia intercepts a Houthi missile aimed at Riyadh; a Kenya cult leader
+is found guilty over 123 deaths; a blast by an Afghan school kills 10.
+
 ## How it works
 
 The front page is stored in this repository as `news-v2.png`
